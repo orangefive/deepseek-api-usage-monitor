@@ -1,0 +1,4 @@
+# Insert the DeepSeek API usage monitor into the current profile.
+- insert:
+    - id: deepseek-api-usage-monitor
+      name: '@local/deepseek-api-usage-monitor'

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "DeepSeek API usage monitor",
+    "description": "Adds a compact card above Settings in the left sidebar that shows today's DeepSeek token usage, its CNY list price, and the current DeepSeek balance in CNY. Point at (or focus) the card to see the input/output/cache split, this month and lifetime totals, recent days, the per-model cost, and the balance breakdown. Usage comes from this machine's Session logs, where DSH records the provider's own token counts. For the balance only, the plugin makes one GET to DeepSeek's official /user/balance endpoint at most once a minute, authenticating with the DeepSeek credential already configured in DSH (account sign-in or API key); the credential is never logged or stored by the plugin. Costs are calculated from DeepSeek's official CNY list prices and peak-hours calendar, so they are a close estimate rather than a billing statement. Turning the plugin off removes the card and stops all collection and balance requests.",
+    "detail": "docs/DETAIL.md"
+  }
+}
